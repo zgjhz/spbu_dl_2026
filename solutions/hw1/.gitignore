@@ -1,0 +1,6 @@
+__pycache__/
+data/
+*.pt
+submission.csv
+.venv/
+*.zip
